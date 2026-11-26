@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+
+# Spark Connect client
+pyspark[connect]==4.0.0
+
+# Database
+psycopg2-binary
+
+# Kafka
+confluent-kafka
+
+# Other API dependencies
+asgiref
+numpy
+pandas
+pyarrow
+grpcio
+grpcio-status
+zstandard
